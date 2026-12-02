@@ -82,7 +82,7 @@ Mi enfoque es separar la lógica de negocio de la interfaz, modernizar código l
 
 ---
 
-## `<AppliedAI />`
+## `<DevelopmentWorkflow />`
 
 - Uso agentes de IA en tareas de complejidad media y alta, y reviso cada resultado antes de integrarlo.
 - Trabajo con Spec-driven Development, usando modo plan, reglas/instrucciones y un documento de contexto.
@@ -103,12 +103,7 @@ Mi enfoque es separar la lógica de negocio de la interfaz, modernizar código l
 
 ---
 
-<div align="center">
-
-## `<Connect />`
-
-*Are you in?*
-
+## `<Contact />`
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-313244?style=for-the-badge&logo=linkedin&logoColor=89b4fa)](https://www.linkedin.com/in/gonzalo-caram/)
 [![Gmail](https://img.shields.io/badge/Gmail-313244?style=for-the-badge&logo=gmail&logoColor=f38ba8)](mailto:gcaram95@gmail.com)
 
