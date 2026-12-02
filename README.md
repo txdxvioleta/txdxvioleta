@@ -2,9 +2,9 @@
 
 # Gonzalo Caram
 
-**Full Stack Software Engineer** · 📍 Tucumán, Argentina (UTC-3) · 🌐 Remote
+**Full Stack Software Engineer** · Tucumán, Argentina (UTC-3) · Remote
 
-[![Status](https://img.shields.io/badge/STATUS-OPEN_TO_WORK-2ea043?style=for-the-badge&logo=checkmarx&logoColor=white)](https://www.linkedin.com/in/gonzalo-caram/)
+[![Status](https://badgewind.agmmnn.workers.dev/STATUS-OPEN_TO_WORK?badgeStyle=bg-(@313244),rounded-lg&leftStyle=bg-(@313244),text-(@cdd6f4),font-bold&rightStyle=bg-(@a6e3a1),text-(@1e1e2e),font-bold&icon=lucide:briefcase-business&iconStyle=text-(@cdd6f4),w-4,h-4&font=jetbrains-mono&textShadow=false)](https://www.linkedin.com/in/gonzalo-caram/)
 
 </div>
 
