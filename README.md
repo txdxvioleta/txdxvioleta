@@ -2,7 +2,7 @@
 
 # Gonzalo Caram
 
-**Full Stack Software Engineer** · Tucumán, Argentina (UTC-3) · Remote
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=CBA6F7&center=true&vCenter=true&width=720&lines=Full+Stack+Software+Engineer;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+NestJS)](https://www.linkedin.com/in/gonzalo-caram)
 
 [![Status](https://badgewind.agmmnn.workers.dev/STATUS-OPEN_TO_WORK?badgeStyle=bg-(@313244),rounded-lg&leftStyle=bg-(@313244),text-(@cdd6f4),font-bold&rightStyle=bg-(@a6e3a1),text-(@1e1e2e),font-bold&icon=lucide:briefcase-business&iconStyle=text-(@cdd6f4),w-4,h-4&font=jetbrains-mono&textShadow=false)](https://www.linkedin.com/in/gonzalo-caram/)
 
